@@ -1,174 +1,180 @@
 <!DOCTYPE html>
 <html lang="ru">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sparkos Site</title>
-    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Портфолио Романа Бутырина (Sparkos): Unity и C# Game Development, Web, Backend, AI-инструменты и 3D.">
+    <meta name="theme-color" content="#080a10">
+    <meta property="og:title" content="Sparkos — Game &amp; Software Developer">
+    <meta property="og:description" content="Игровые системы, веб-приложения и технические эксперименты Романа Бутырина.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="Resources/LogoW.png">
+    <title>Sparkos — Game &amp; Software Developer</title>
     <link rel="stylesheet" href="normalize.css">
-    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-180x180.png">
-    <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120x120.png">
-    <link rel="apple-touch-icon" sizes="76x76" href="apple-touch-icon-76x76.png">
-    <link rel="shortcut icon" href="fav.ico" type="image/x-icon">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="fav.ico" type="image/x-icon">
 </head>
-
 <body>
-    <div id="Site">
-        <header>
-            <img class="logo" src="Resources/LogoW.png" alt="Logo">
-            <div id="Menu">
-                <a class="MenuTitle" href="#start">Начало &nbsp;&nbsp;</a>
-                <a class="MenuTitle" href="#me">Обо мне &nbsp;&nbsp;</a>
-                <a class="MenuTitle" href="#works">Работы &nbsp;&nbsp;</a>
-                <a class="MenuTitle" href="#contacts">Контакты &nbsp;&nbsp;</a>
-            </div>
-        </header>
-        <Section id="start" class="Start">
-            <div class="Info">
-                <label class="Title">
-                    Сайт для продвижения или просто показать свои умения в разработке сайтов. Принимаю заказы ;)
-                </label>
-                <video loop autoplay muted playsinline webkit-playsinline onclick="this.play()">
-                    <source src="Resources/output_no_bg2.webm" type="video/webm">
-                </video>
-                <img src="Resources/Block.png" alt="boop" class="video">
-            </div>
-            <br>
-            <br>
-            <br>
-            <br>
-            <label class="DownTitle">Сделаю всё, что угодно, быстро, качественно, а самое главное - </label>
-            <section class="DT2">
-                <label class="DownTitle">с душой и без всяких AI для генерации кода.</label>
-            </section>
-        </Section>
-        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
-        <hr>
-        <br>
-        <Section id="me" class="Me">
-            <label class="what">Обо мне</label>
-            <br>
-            <br>
-            <div class="Introduce">
-                <Label class="TitleN">Привет! Меня зовут Роман Бутырин, я обладаю некоторыми умениями:</Label>
-            </div>
-            <br>
-            <div class="cart">
-                <div class="element">
-                    <h2 class="title">AI</h2>
-                    <p class="description">Работа с искусственным интеллектом для генерации фонов (как и на этой странице) и просто изображений для сайта.</p>
-                </div>
-                <div class="element">
-                    <h2 class="title">PHP</h2>
-                    <p class="description">Работа с подключением к БД посредством MySQL и PHPMyAdmin. Сочетание как HTML, так и PHP. С поддержкой стилей CSS и параллельным JavaScript.</p>
-                </div>
-                <div class="element">
-                    <h2 class="title">FIGMA</h2>
-                    <p class="description">Разработка макетов сайта в приложении Figma.</p>
-                </div>
-                <div class="element">
-                    <h2 class="title">TILDA</h2>
-                    <p class="description">Разработка лендинга или многостраничного сайта на базе Tilda.</p>
-                </div>
-                <div class="element">
-                    <h2 class="title">GIT</h2>
-                    <p class="description">Работа с Git, точнее GitHub, GitHub Pages.</p>
-                </div>
-                <div class="element">
-                    <h2 class="title">C#</h2>
-                    <p class="description">Разработка "форм" и ботов на базе языка программирования C#.</p>
-                </div>
-                <div class="element">
-                    <h2 class="title">PYTHON</h2>
-                    <p class="description">Разработка ботов на базе языка программирования Python.</p>
-                </div>
-                <div class="element">
-                    <h2 class="title">JAVASCRIPT</h2>
-                    <p class="description">Валидация на базе JavaScript.</p>
-                </div>
-                <div class="element">
-                    <h2 class="title">PHOTOSHOP</h2>
-                    <p class="description">Создание макетов, разработка дизайна в Photoshop.</p>
-                </div>
-                <div class="element">
-                    <h2 class="title">HTML</h2>
-                    <p class="description">Работа с простыми (и не только) страницами на языке разметки HTML.</p>
-                </div>
-                <div class="element">
-                    <h2 class="title">CSS</h2>
-                    <p class="description">Работа с стилями для страницы HTML.</p>
-                </div>
-                <div class="element">
-                    <h2 class="title">Не хватает?</h2>
-                    <p class="description">Если не хватило информации с сайта, или он давно не обновляется (информация в подвале сайта) - напишите мне, может я уже знаю нужную вам технологию и обновлю сайт.</p>
-                </div>
-            </div>
-        </Section>
-        <br><br><br><br><br><br><br><br>
-        <hr>
-        <br>
-        <Section id="works" class="Works">
-            <label class="what">Работы</label>
-            <br>
-            <br>
-            <div class="Introduce">
-                <Label class="TitleN">Вот примеры моих работ для ознакомления (все работы несут учебный характер, то есть, созданы в качестве работ на учебе. Будьте первыми, кто закажет реальный проект!):</Label>
-            </div>
-            <br>
-            <div class="cart">
-                <div class="element2">
-                    <h2 class="title">Кинотеатр</h2>
-                    <a href="https://butis21.github.io/cinema_one/"> <img src="Resources/pr/1.png" class="imgpr"> </a>
-                </div>
-                <div class="element2">
-                    <h2 class="title">Гироскутер</h2>
-                    <a href="https://butis21.github.io/MyGiro/"> <img src="Resources/pr/2.png" class="imgpr"> </a>
-                </div>
-                <div class="element2">
-                    <h2 class="title">Проверка логина</h2>
-                    <a href="https://butis21.github.io/LoginTST/"> <img src="Resources/pr/3.png" class="imgpr"> </a>
-                </div>
-                <div class="element2">
-                    <h2 class="title">Sublime Text</h2>
-                    <a href="https://butis21.github.io/Position/"> <img src="Resources/pr/4.png" class="imgpr"> </a>
-                </div>
-                <div class="element2">
-                    <h2 class="title">Крутой сайт</h2>
-                    <a href="https://butis21.github.io/CoolSite/"> <img src="Resources/pr/5.png" class="imgpr"> </a>
-                </div>
-                <div class="element2">
-                    <h2 class="title">Новостной сайт</h2>
-                    <a href="http://phttnews.byethost24.com/index.php"> <img src="Resources/pr/6.png" class="imgpr"> </a>
-                </div>
-            </div>
-        </Section>
-        <footer id="contacts" class="Contacts">
-            <div class="agr">
-                <a href="https://vk.com/rbutyrin" target="_blank">~Мой профиль в VK~</a>
-                <br>
-                <label>При проблемах с отображением сайта - сбросьте кэш браузера, либо смените браузер на другой.<br>Обновление сайта: 03.04.2024</label>
-            </div>
-        </footer>
-    </div>
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const menuItems = document.querySelectorAll('#Menu a');
-    
-            menuItems.forEach(item => {
-                item.addEventListener('click', function (event) {
-                    event.preventDefault();
-    
-                    const sectionId = this.getAttribute('href').substring(1);
-                    const targetSection = document.getElementById(sectionId);
-    
-                    if (targetSection) {
-                        targetSection.scrollIntoView({ behavior: 'smooth' });
-                    }
-                });
-            });
-        });
-    </script>
-</body>
+    <a class="skip-link" href="#main-content">Перейти к содержимому</a>
 
+    <div class="ambient ambient-one" aria-hidden="true"></div>
+    <div class="ambient ambient-two" aria-hidden="true"></div>
+
+    <header class="site-header" id="top">
+        <a class="brand" href="#hero" aria-label="Sparkos — на главную">
+            <img class="logo" src="Resources/LogoW.png" alt="Логотип Sparkos" width="1280" height="720">
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">
+            <span class="menu-toggle-label">Меню</span>
+            <span class="menu-toggle-icon" aria-hidden="true"></span>
+        </button>
+        <nav class="main-nav" id="main-menu" aria-label="Основная навигация">
+            <a href="#about">Обо мне</a>
+            <a href="#skills">Навыки</a>
+            <a href="#projects">Проекты</a>
+            <a href="#why-me">Почему я</a>
+            <a class="nav-contact" href="#contacts">Контакты</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero section" id="hero" aria-labelledby="hero-title">
+            <div class="hero-copy reveal">
+                <p class="eyebrow"><span class="status-dot"></span> Open to work · Екатеринбург</p>
+                <h1 id="hero-title">Создаю миры,<br><span>системы и код.</span></h1>
+                <p class="hero-lead">Привет, я <strong>Роман Бутырин</strong>, также известный как <strong>Sparkos</strong>. Разрабатываю игры, веб-приложения и технические проекты — от идеи и прототипа до работающего результата.</p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">Смотреть проекты <span aria-hidden="true">↘</span></a>
+                    <a class="button button-ghost" href="https://github.com/butis21" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+                <ul class="hero-tags" aria-label="Основные направления">
+                    <li>Unity / C#</li>
+                    <li>Game Development</li>
+                    <li>Web &amp; Backend</li>
+                    <li>AI-assisted</li>
+                </ul>
+            </div>
+            <div class="hero-visual reveal" aria-label="Фирменная визуализация Sparkos">
+                <div class="visual-frame">
+                    <span class="frame-label">SPARKOS_LAB // 2026</span>
+                    <video loop autoplay muted playsinline poster="Resources/Block.png" aria-label="Анимация Sparkos">
+                        <source src="Resources/output_no_bg2.webm" type="video/webm">
+                    </video>
+                    <img class="video-fallback" src="Resources/Block.png" alt="Абстрактная фирменная графика Sparkos">
+                    <span class="orbit orbit-one" aria-hidden="true"></span>
+                    <span class="orbit orbit-two" aria-hidden="true"></span>
+                </div>
+                <div class="visual-note"><span>01</span> Технологии с характером</div>
+            </div>
+        </section>
+
+        <section class="ticker" aria-label="Направления разработки">
+            <div class="ticker-track">
+                <span>GAME DEVELOPMENT</span><i>✦</i><span>UNITY</span><i>✦</i><span>WEB</span><i>✦</i><span>BACKEND</span><i>✦</i><span>AI TOOLS</span><i>✦</i><span>3D / BLENDER</span>
+            </div>
+        </section>
+
+        <section class="about section" id="about" aria-labelledby="about-title">
+            <div class="section-heading reveal">
+                <p class="section-index">02 / Обо мне</p>
+                <h2 id="about-title">Разработчик на стыке<br><span>игр и технологий</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-copy reveal">
+                    <p class="large-copy">Я создаю проекты, в которых важны не только внешний вид, но и то, <strong>как всё устроено внутри</strong>.</p>
+                    <p>Моё главное направление — разработка игр на Unity и C#: физика персонажа, игровые механики, архитектура систем и собственные технические решения. Параллельно развиваюсь в Web Development, Backend и работе с базами данных.</p>
+                    <p>Использую AI-инструменты как помощника в исследовании, прототипировании и творческом процессе. Blender и 3D дополняют мой стек, когда проекту нужны собственные пространства, модели и визуальный язык.</p>
+                </div>
+                <dl class="about-facts reveal">
+                    <div><dt>Фокус</dt><dd>Game Development</dd></div>
+                    <div><dt>Основной стек</dt><dd>Unity · C# · Web</dd></div>
+                    <div><dt>Подход</dt><dd>От идеи до результата</dd></div>
+                    <div><dt>Никнейм</dt><dd>Sparkos</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <section class="skills section" id="skills" aria-labelledby="skills-title">
+            <div class="section-heading reveal">
+                <p class="section-index">03 / Инструментарий</p>
+                <h2 id="skills-title">Технологии, которыми<br><span>я решаю задачи</span></h2>
+            </div>
+            <div class="skill-grid">
+                <article class="skill-card skill-featured reveal"><span class="skill-number">01</span><h3>Game Development</h3><p>Разработка игровых систем, прототипов, механик и 3D-проектов.</p><ul><li>Unity</li><li>C#</li><li>Blender</li></ul></article>
+                <article class="skill-card reveal"><span class="skill-number">02</span><h3>Frontend</h3><p>Быстрые, адаптивные и выразительные интерфейсы без лишних зависимостей.</p><ul><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></article>
+                <article class="skill-card reveal"><span class="skill-number">03</span><h3>Backend</h3><p>Серверная логика, данные и связка клиентской части с системой.</p><ul><li>PHP</li><li>MySQL</li><li>Node.js</li></ul></article>
+                <article class="skill-card reveal"><span class="skill-number">04</span><h3>Programming</h3><p>Языки для игровых, прикладных и экспериментальных проектов.</p><ul><li>C#</li><li>Python</li><li>Java</li></ul></article>
+                <article class="skill-card reveal"><span class="skill-number">05</span><h3>Tools</h3><p>Контроль версий, проектирование интерфейсов и визуальная работа.</p><ul><li>Git / GitHub</li><li>Figma</li><li>Photoshop</li></ul></article>
+                <article class="skill-card reveal"><span class="skill-number">06</span><h3>AI-assisted</h3><p>Исследование решений, быстрые прототипы и генерация визуальных идей.</p><ul><li>AI tools</li><li>Prompting</li><li>Prototyping</li></ul></article>
+            </div>
+        </section>
+
+        <section class="projects section" id="projects" aria-labelledby="projects-title">
+            <div class="section-heading reveal">
+                <p class="section-index">04 / Избранные работы</p>
+                <h2 id="projects-title">Главные проекты</h2>
+            </div>
+
+            <article class="project-hero reveal">
+                <div class="project-visual project-sonic">
+                    <div class="project-signal"><span></span> FLAGSHIP PROJECT</div>
+                    <div class="sonic-mark" aria-hidden="true"><strong>EX</strong><small>BOUND</small></div>
+                    <p>VELOCITY // PHYSICS // 3D</p>
+                </div>
+                <div class="project-content">
+                    <div class="project-meta"><span>01</span><span>Game Development</span><span>В разработке</span></div>
+                    <h3>Sonic ExBound<br><span>/ Rebirth</span></h3>
+                    <p class="project-lead">Собственный технический 3D-проект на Unity, посвящённый скоростному геймплею и переосмыслению механик Sonic.</p>
+                    <p>Разработка физики персонажа, управления импульсом и скоростью, взаимодействия с окружением, игровых механик и архитектуры внутреннего игрового движка.</p>
+                    <ul class="tech-list"><li>Unity 3D</li><li>C#</li><li>Character Physics</li><li>Game Mechanics</li><li>Engine Systems</li></ul>
+                    <a class="project-link" href="https://github.com/butis21" target="_blank" rel="noopener noreferrer">Следить за разработкой <span aria-hidden="true">↗</span></a>
+                </div>
+            </article>
+
+            <div class="project-grid">
+                <article class="project-card reveal"><div class="project-card-top"><span>02</span><span>AR / MOBILE</span></div><div class="project-icon" aria-hidden="true">⌖</div><h3>AR Navigation</h3><p>Мобильная навигация с дополненной реальностью: пространственные подсказки и исследование AR/WebXR-подходов.</p><ul class="tech-list"><li>Unity</li><li>AR</li><li>WebXR</li></ul><a href="https://github.com/butis21" target="_blank" rel="noopener noreferrer" aria-label="AR Navigation на GitHub">Подробнее <span aria-hidden="true">↗</span></a></article>
+                <article class="project-card reveal"><div class="project-card-top"><span>03</span><span>LOW-LEVEL</span></div><div class="project-icon" aria-hidden="true">▣</div><h3>PS1 Homebrew Engine</h3><p>Экспериментальный игровой движок и изучение низкоуровневой разработки для оригинальной PlayStation.</p><ul class="tech-list"><li>PSn00bSDK</li><li>C</li><li>PlayStation 1</li></ul><a href="https://github.com/butis21" target="_blank" rel="noopener noreferrer" aria-label="PS1 Homebrew Engine на GitHub">Подробнее <span aria-hidden="true">↗</span></a></article>
+                <article class="project-card reveal"><div class="project-card-top"><span>04</span><span>FULLSTACK</span></div><div class="project-icon" aria-hidden="true">☁</div><h3>Student Cloud</h3><p>Веб-система для работы с учебными данными, серверной логикой и организованным хранением информации.</p><ul class="tech-list"><li>Backend</li><li>Database</li><li>Web</li></ul><a href="https://github.com/butis21" target="_blank" rel="noopener noreferrer" aria-label="Student Cloud на GitHub">Подробнее <span aria-hidden="true">↗</span></a></article>
+            </div>
+        </section>
+
+        <section class="learning section" id="learning-projects" aria-labelledby="learning-title">
+            <div class="section-heading compact reveal">
+                <p class="section-index">05 / Архив и практика</p>
+                <h2 id="learning-title">Учебные проекты</h2>
+                <p>Первые веб-работы, на которых я изучал вёрстку, интерфейсы и взаимодействие с данными.</p>
+            </div>
+            <div class="learning-grid">
+                <article class="learning-card reveal"><a href="https://butis21.github.io/cinema_one/" target="_blank" rel="noopener noreferrer"><img src="Resources/pr/1.png" alt="Превью сайта кинотеатра" width="1090" height="592" loading="lazy"><div><span>HTML · CSS</span><h3>Кинотеатр</h3><strong>Открыть ↗</strong></div></a></article>
+                <article class="learning-card reveal"><a href="https://butis21.github.io/MyGiro/" target="_blank" rel="noopener noreferrer"><img src="Resources/pr/2.png" alt="Превью сайта о гироскутерах" width="1090" height="592" loading="lazy"><div><span>Landing page</span><h3>Гироскутер</h3><strong>Открыть ↗</strong></div></a></article>
+                <article class="learning-card reveal"><a href="https://butis21.github.io/LoginTST/" target="_blank" rel="noopener noreferrer"><img src="Resources/pr/3.png" alt="Превью проекта проверки логина" width="1090" height="592" loading="lazy"><div><span>JavaScript</span><h3>Проверка логина</h3><strong>Открыть ↗</strong></div></a></article>
+                <article class="learning-card reveal"><a href="https://butis21.github.io/Position/" target="_blank" rel="noopener noreferrer"><img src="Resources/pr/4.png" alt="Превью сайта о Sublime Text" width="1090" height="592" loading="lazy"><div><span>Web layout</span><h3>Sublime Text</h3><strong>Открыть ↗</strong></div></a></article>
+                <article class="learning-card reveal"><a href="https://butis21.github.io/CoolSite/" target="_blank" rel="noopener noreferrer"><img src="Resources/pr/5.png" alt="Превью творческого сайта" width="1090" height="592" loading="lazy"><div><span>Creative web</span><h3>Крутой сайт</h3><strong>Открыть ↗</strong></div></a></article>
+                <article class="learning-card reveal"><a href="http://phttnews.byethost24.com/index.php" target="_blank" rel="noopener noreferrer"><img src="Resources/pr/6.png" alt="Превью новостного сайта" width="1853" height="944" loading="lazy"><div><span>PHP · MySQL</span><h3>Новостной сайт</h3><strong>Открыть ↗</strong></div></a></article>
+            </div>
+        </section>
+
+        <section class="why section" id="why-me" aria-labelledby="why-title">
+            <div class="why-intro reveal"><p class="section-index">06 / Почему я</p><h2 id="why-title">Мне интересно<br><span>дойти до сути.</span></h2><p>Не просто собрать экран, а понять систему и заставить её работать как единое целое.</p></div>
+            <ol class="why-list">
+                <li class="reveal"><span>01</span><div><h3>Сложные проекты</h3><p>Люблю задачи, где нужно соединить код, физику, дизайн и системное мышление.</p></div></li>
+                <li class="reveal"><span>02</span><div><h3>Самостоятельное развитие</h3><p>Осваиваю новые технологии через документацию, эксперименты и собственные проекты.</p></div></li>
+                <li class="reveal"><span>03</span><div><h3>Полный цикл</h3><p>Развиваю идею от первого прототипа до работающего и понятного результата.</p></div></li>
+                <li class="reveal"><span>04</span><div><h3>Широкий кругозор</h3><p>Соединяю интерес к играм, Web, Backend, AI-инструментам и трёхмерной графике.</p></div></li>
+            </ol>
+        </section>
+    </main>
+
+    <footer class="site-footer" id="contacts">
+        <div class="footer-main reveal">
+            <p class="section-index">07 / Контакты</p>
+            <h2>Создадим что-нибудь<br><span>необычное?</span></h2>
+            <p>Открыт к предложениям о работе, совместным проектам и интересным техническим задачам.</p>
+            <div class="footer-links"><a href="https://github.com/butis21" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a href="https://vk.com/rbutyrin" target="_blank" rel="noopener noreferrer">VK ↗</a></div>
+        </div>
+            <div class="footer-bottom"><div><strong>Роман Бутырин</strong><span>Game &amp; Software Developer</span></div><p>© <span id="current-year">2026</span> Sparkos</p><a href="#top">Наверх ↑</a></div>
+    </footer>
+
+    <script src="javascript.js"></script>
+</body>
 </html>
